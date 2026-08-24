@@ -152,6 +152,9 @@ h1{
 .edit-btn:hover{
     opacity:0.9;
 }
-
+.filters button.active{
+    background-color:#007bff;
+    color:white;
+}
 
 

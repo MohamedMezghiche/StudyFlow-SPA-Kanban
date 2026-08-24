@@ -3,6 +3,22 @@ const taskInput = document.getElementById("taskInput");
 const addTaskBtn = document.getElementById("addTaskBtn");
 const taskList = document.getElementById("taskList");
 
+const allBtn = document.getElementById("allBtn");
+const activeBtn = document.getElementById("activeBtn");
+const completedBtn = document.getElementById("completedBtn");
+function setActiveButton(button){
+
+    allBtn.classList.remove("active");
+    activeBtn.classList.remove("active");
+    completedBtn.classList.remove("active");
+
+    button.classList.add("active");
+
+}
+allBtn.classList.add("active");
+
+
+
 addTaskBtn.addEventListener("click", addTask);
 
 function addTask() {
@@ -70,6 +86,56 @@ editBtn.addEventListener("click", function () {
     }
 
 });
+
+allBtn.addEventListener("click", function () {
+
+    setActiveButton(allBtn);
+
+    const tasks = document.querySelectorAll(".task-item");
+
+    tasks.forEach(task => {
+        task.style.display = "flex";
+    });
+
+});
+
+activeBtn.addEventListener("click", function () {
+
+    setActiveButton(activeBtn);
+
+    const tasks = document.querySelectorAll(".task-item");
+
+    tasks.forEach(task => {
+
+        if(task.classList.contains("completed")){
+            task.style.display = "none";
+        } else {
+            task.style.display = "flex";
+        }
+
+    });
+
+});
+
+completedBtn.addEventListener("click", function () {
+
+    setActiveButton(completedBtn);
+
+    const tasks = document.querySelectorAll(".task-item");
+
+    tasks.forEach(task => {
+
+        if(task.classList.contains("completed")){
+            task.style.display = "flex";
+        } else {
+            task.style.display = "none";
+        }
+
+    });
+
+});
+
+
 
 
 
