@@ -1,9 +1,50 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task Manager SPA</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Task Manager SPA</h1>
+
+    <div class="container">
+
+        <h1>Task Manager SPA</h1>
+
+        <div class="task-input">
+            <input type="text" placeholder="Enter a new task...">
+            <button>Add Task</button>
+        </div>
+
+        <div class="task-list">
+
+            <div class="task-item">
+                <span class="checkbox"></span>
+                <span>Learn JavaScript</span>
+            </div>
+
+            <div class="task-item">
+                <span class="checkbox"></span>
+                <span>Finish Agile Assignment</span>
+            </div>
+
+            <div class="task-item completed">
+                <span class="checkbox completed-box">✓</span>
+                <span>Submit Project Report</span>
+            </div>
+
+        </div>
+
+        <div class="filters">
+            <button>All</button>
+            <button>Active</button>
+            <button>Completed</button>
+        </div>
+
+    </div>
+
 </body>
 </html>
+
