@@ -124,3 +124,19 @@ h1{
     opacity:0.9;
 }
 
+.checkbox{
+    cursor:pointer;
+}
+
+.completed-box{
+    background-color:#28a745;
+    color:white;
+    border:none;
+}
+
+.completed span:nth-child(2){
+    text-decoration:line-through;
+    color:gray;
+}
+
+

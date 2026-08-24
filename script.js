@@ -34,6 +34,24 @@ deleteBtn.addEventListener("click", function () {
     taskItem.remove();
 });
 
+const checkbox = taskItem.querySelector(".checkbox");
+
+checkbox.addEventListener("click", function () {
+
+    taskItem.classList.toggle("completed");
+
+    if(taskItem.classList.contains("completed")){
+        checkbox.classList.add("completed-box");
+        checkbox.textContent = "✓";
+    } else {
+        checkbox.classList.remove("completed-box");
+        checkbox.textContent = "";
+    }
+
+});
+
+
+
 
 
     taskInput.value = "";
