@@ -139,4 +139,19 @@ h1{
     color:gray;
 }
 
+.edit-btn{
+    margin-left:auto;
+    padding:6px 10px;
+    background-color:yellow;
+    color:black;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.edit-btn:hover{
+    opacity:0.9;
+}
+
+
 

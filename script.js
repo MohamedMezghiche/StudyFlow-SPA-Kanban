@@ -18,11 +18,15 @@ function addTask() {
     taskItem.classList.add("task-item");
 
   
+
 taskItem.innerHTML = `
     <span class="checkbox"></span>
-    <span>${taskText}</span>
+    <span class="task-text">${taskText}</span>
+    <button class="edit-btn">Edit</button>
     <button class="delete-btn">Delete</button>
 `;
+
+
 
 
 
@@ -49,6 +53,24 @@ checkbox.addEventListener("click", function () {
     }
 
 });
+
+const editBtn = taskItem.querySelector(".edit-btn");
+
+editBtn.addEventListener("click", function () {
+
+    const taskTextElement = taskItem.querySelector(".task-text");
+
+    const newText = prompt(
+        "Edit task:",
+        taskTextElement.textContent
+    );
+
+    if(newText !== null && newText.trim() !== ""){
+        taskTextElement.textContent = newText.trim();
+    }
+
+});
+
 
 
 
