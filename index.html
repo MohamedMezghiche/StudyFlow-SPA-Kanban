@@ -13,29 +13,18 @@
 
         <h1>Task Manager SPA</h1>
 
-        <div class="task-input">
-            <input type="text" placeholder="Enter a new task...">
-            <button>Add Task</button>
-        </div>
+       
+<div class="task-input">
+    <input id="taskInput" type="text" placeholder="Enter a new task...">
+    <button id="addTaskBtn">Add Task</button>
+</div>
 
-        <div class="task-list">
 
-            <div class="task-item">
-                <span class="checkbox"></span>
-                <span>Learn JavaScript</span>
-            </div>
+        
+<div id="taskList" class="task-list">
+</div>
 
-            <div class="task-item">
-                <span class="checkbox"></span>
-                <span>Finish Agile Assignment</span>
-            </div>
 
-            <div class="task-item completed">
-                <span class="checkbox completed-box">✓</span>
-                <span>Submit Project Report</span>
-            </div>
-
-        </div>
 
         <div class="filters">
             <button>All</button>
@@ -44,6 +33,9 @@
         </div>
 
     </div>
+
+<script src="script.js"></script>
+
 
 </body>
 </html>
