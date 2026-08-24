@@ -109,3 +109,18 @@ h1{
 .filters button:hover{
     opacity:0.9;
 }
+
+.delete-btn{
+    margin-left:auto;
+    padding:6px 10px;
+    background-color:#dc3545;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.delete-btn:hover{
+    opacity:0.9;
+}
+

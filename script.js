@@ -17,12 +17,24 @@ function addTask() {
     const taskItem = document.createElement("div");
     taskItem.classList.add("task-item");
 
-    taskItem.innerHTML = `
-        <span class="checkbox"></span>
-        <span>${taskText}</span>
-    `;
+  
+taskItem.innerHTML = `
+    <span class="checkbox"></span>
+    <span>${taskText}</span>
+    <button class="delete-btn">Delete</button>
+`;
+
+
 
     taskList.appendChild(taskItem);
+    
+const deleteBtn = taskItem.querySelector(".delete-btn");
+
+deleteBtn.addEventListener("click", function () {
+    taskItem.remove();
+});
+
+
 
     taskInput.value = "";
 }
